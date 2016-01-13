@@ -1,4 +1,5 @@
 Welcome to the OSTIA wiki!
+
 OSTIA, a.k.a., "On-the-fly Storm Topology Inference Analysis". Note that, in order to use OSTIA in action, you will need to have a reasonably latest version of Ruby and the RVM (https://rvm.io/) will take care of that. Also, you may have to install GraphViz to visualise outputs.
 
 Also, unless you have already done so, you may have to install Homebrew missing package managers (http://brew.sh/) on your mac os x distribution in case the application would not run in your MAC system.
