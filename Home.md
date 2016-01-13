@@ -1,11 +1,13 @@
 Welcome to the OSTIA wiki!
 OSTIA, a.k.a., "On-the-fly Storm Topology Inference Analysis"
 
-TASKS:
-1. Build the parser
-2. Find the models that can match the parsed constructs
-3. Define constraints to be run on the topology
-4. Define additional analyses and verification that can be done
+USAGE 1
+
+cd [PATH_TO]/OSTIA/ostia-rb/
+./ostia.rb ../examples/FocusedCrawler.java tmp.json json
+
+USAGE 2
+
 
 
 targets:
